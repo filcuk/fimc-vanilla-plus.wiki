@@ -7,7 +7,7 @@ Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
 
 | Command                                                              | Permission                 | Description                                           |
 |----------------------------------------------------------------------|----------------------------|-------------------------------------------------------|
-| chunky start [world] [shape] [\<centerX\> \<centerZ\>] [radius] [radius] | chunky.command.start       | Start a new chunk generation task                     |
+| `chunky start [world] [shape] [\<centerX\> \<centerZ\>] [radius] [radius]` | chunky.command.start       | Start a new chunk generation task                     |
 | chunky pause [world]                                                 | chunky.command.pause       | Pause current tasks and save progress                 |
 | chunky continue [world]                                              | chunky.command.continue    | Continues pre-generation for all worlds               |
 | chunky cancel [world]                                                | chunky.command.cancel      | Stop and delete current or saved tasks                |
