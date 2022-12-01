@@ -1,3 +1,7 @@
+# AntiGhost
+
+# Default Options
+
 # Chunky
 Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
 
@@ -33,3 +37,5 @@ Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/
 | chunky border list            | chunky.command.border | List active world borders           |
 | chunky border load [world]    | chunky.command.border | Load the world border in a world    |
 | chunky border bypass [player] | chunky.command.border | Temporarily bypass the world border |
+
+# You're in Grave Danger
