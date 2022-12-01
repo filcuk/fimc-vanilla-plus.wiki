@@ -1,0 +1,35 @@
+# Chunky
+Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
+
+| Command                                                              | Permission                 | Description                                           |
+|----------------------------------------------------------------------|----------------------------|-------------------------------------------------------|
+| chunky start [world] [shape] [\<centerX\> \<centerZ\>] [radius] [radius] | chunky.command.start       | Start a new chunk generation task                     |
+| chunky pause [world]                                                 | chunky.command.pause       | Pause current tasks and save progress                 |
+| chunky continue [world]                                              | chunky.command.continue    | Continues pre-generation for all worlds               |
+| chunky cancel [world]                                                | chunky.command.cancel      | Stop and delete current or saved tasks                |
+| chunky world [world]                                                 | chunky.command.world       | Sets the target world                                 |
+| chunky shape [shape]                                                 | chunky.command.shape       | Set the shape to generate                             |
+| chunky center [\<x\> \<z\>]                                              | chunky.command.center      | Set the center block location                         |
+| chunky radius <radius> [radius]                                      | chunky.command.radius      | Set the radius (or radii)                             |
+| chunky worldborder                                                   | chunky.command.worldborder | Set the center and radius to match the world border   |
+| chunky spawn                                                         | chunky.command.spawn       | Set the center to the default vanilla spawn point     |
+| chunky corners \<x1\> \<z1\> \<x2\> \<z2\>                                   | chunky.command.corners     | Set the center and radius automatically               |
+| chunky pattern                                                       | chunky.command.pattern     | Set the generation pattern                            |
+| chunky selection                                                     | chunky.command.selection   | Display the current selection                         |
+| chunky silent                                                        | chunky.command.silent      | Toggle displaying update messages from tasks          |
+| chunky quiet \<interval\>                                              | chunky.command.quiet       | Set the quiet interval for update messages from tasks |
+| chunky progress                                                      | chunky.command.progress    | Display pre-generation progress in-game for all tasks |
+| chunky reload                                                        | chunky.command.reload      | Reload the configuration or tasks                     |
+| chunky trim [world] [shape] [\<centerX\> \<centerZ\>] [radius] [radius]  | chunky.command.trim        | chunky trim world square 0 0 10k                      |
+
+# Chunky Border
+Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
+
+| Command                       | Permission            | Description                         |
+|:------------------------------|:----------------------|:------------------------------------|
+| chunky border add [world]     | chunky.command.border | Create a world border               |
+| chunky border remove          | chunky.command.border | Remove a world border               |
+| chunky border wrap [type]     | chunky.command.border | Set the world border wrap type      |
+| chunky border list            | chunky.command.border | List active world borders           |
+| chunky border load [world]    | chunky.command.border | Load the world border in a world    |
+| chunky border bypass [player] | chunky.command.border | Temporarily bypass the world border |
