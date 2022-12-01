@@ -1,2 +1,1 @@
-
-# Commands
+Latest: [release](https://github.com/filcuk/fimc-vanilla-plus/releases/latest)
