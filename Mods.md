@@ -43,3 +43,15 @@ Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/
 | `chunky border bypass [player]` | `chunky.command.border` | Temporarily bypass the world border |
 
 # You're in Grave Danger
+Docs: [B1n-ry/Youre-in-grave-danger/wiki](https://github.com/B1n-ry/Youre-in-grave-danger/wiki)  
+Config: `config/yigd.toml`
+
+| Command           | Permission             | Description         |
+|-------------------|------------------------|---------------------|
+| yigd moderate     | yigd.command.moderate  |                     |
+| yigd rob [user]   | yigd.command.rob       |                     |
+| yigd restore      | yigd.command.restore   |                     |
+| yigd grave [user] | yigd.command.view      |                     |
+| yigd clear [user] | yigd.command.clear     |                     |
+| yigd whitelist    | yigd.command.whitelist |                     |
+|                   | yigd.command.delete    | Delete grave in GUI |
