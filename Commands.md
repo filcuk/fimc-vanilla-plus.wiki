@@ -1,8 +1,8 @@
 # AntiGhost
 
-| Command | Permission | Description                                     |
-|---------|------------|-------------------------------------------------|
-| `ghost` |            | Requests 4 block cube radius update from server |
+| Command | Permission | Key |                   Description                   |
+|:-------:|:----------:|-----|:-----------------------------------------------:|
+| `ghost` |            | G   | Requests 4 block cube radius update from server |
 
 # Default Options
 
@@ -28,7 +28,7 @@ Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
 | `chunky quiet <interval>`                                  | `chunky.command.quiet`       | Set the quiet interval for update messages from tasks |
 | `chunky progress`                                          | `chunky.command.progress`    | Display pre-generation progress in-game for all tasks |
 | `chunky reload`                                            | `chunky.command.reload`      | Reload the configuration or tasks                     |
-| `chunky trim [world] [shape] [<x> <z>] [radius] [radius]`  | `chunky.command.trim`        | chunky trim world square 0 0 10k                      |
+| `chunky trim [world] [shape] [<x> <z>] [radius] [radius]`  | `chunky.command.trim`        | Delete chunks outside the selection                      |
 
 # Chunky Border
 Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
