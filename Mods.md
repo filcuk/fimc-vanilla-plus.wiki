@@ -1,14 +1,31 @@
 # AntiGhost
 
+### Commands
 | Command | Permission | Key |                   Description                   |
 |:-------:|:----------:|-----|:-----------------------------------------------:|
 | `ghost` |            | G   | Requests 4 block cube radius update from server |
 
 # Default Options
+CurseForge: [default-options](https://www.curseforge.com/minecraft/mc-mods/default-options)
+
+#### Usage:
+1. Configure options, keybinds and server list
+1. Join a world and run `/defaultoptions saveAll`
+1. Do not include options.txt and servers.dat in the modpack root
+1. Fresh installations will now start with default options
+
+### Commands
+| Command                      | Permission | Description                                     |
+|------------------------------|------------|-------------------------------------------------|
+| `defaultoptions saveOptions` |            |                                                 |
+| `defaultoptions saveAll`     |            | Save current options to `config/defaultoptions` |
+
+# Dynamp
 
 # Chunky
 Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
 
+### Commands
 | Command                                                    | Permission                   | Description                                           |
 |------------------------------------------------------------|------------------------------|-------------------------------------------------------|
 | `chunky start [world] [shape] [<x> <z>] [radius] [radius]` | `chunky.command.start`       | Start a new chunk generation task                     |
@@ -33,6 +50,7 @@ Docs: [Chunky/wiki/Commands](https://github.com/pop4959/Chunky/wiki/Commands)
 # Chunky Border
 Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
 
+### Commands
 | Command                         | Permission              | Description                         |
 |:--------------------------------|:------------------------|:------------------------------------|
 | `chunky border add [world]`     | `chunky.command.border` | Create a world border               |
@@ -46,6 +64,7 @@ Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/
 Docs: [B1n-ry/Youre-in-grave-danger/wiki](https://github.com/B1n-ry/Youre-in-grave-danger/wiki)  
 Config: `config/yigd.toml`
 
+### Commands
 | Command             | Permission               | Description         |
 |---------------------|--------------------------|---------------------|
 | `yigd moderate`     | `yigd.command.moderate`  |                     |
