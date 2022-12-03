@@ -60,6 +60,24 @@ Docs: [ChunkyBorder/wiki/Commands](https://github.com/pop4959/ChunkyBorder/wiki/
 | `chunky border load [world]`    | `chunky.command.border` | Load the world border in a world    |
 | `chunky border bypass [player]` | `chunky.command.border` | Temporarily bypass the world border |
 
+# Simple Voice Chat
+Docs: [voicechat/wiki](https://modrepo.de/minecraft/voicechat/wiki/)  
+Config: `config/voicechat/*`  
+
+### Setup
+* Open port `24454/UDP` (can be changed in config)
+
+### Commands
+| Command                     | Permission         | Description                                 |
+|:----------------------------|:-------------------|:--------------------------------------------|
+| `voicechat help`            |                    | Shows all possible commands                 |
+| `voicechat test [player]`   | `voicechat.admin`  | Tests the voice chat connection of a player |
+| `voicechat invite [player]` |                    | Invites the player to your group            |
+| `voicechat join [group]`    | `voicechat.groups` | Connects you to the group                   |
+| `voicechat leave`           |                    | Disconnects you from your group             |
+|                             | `voicechat.listen` |                                             |
+|                             | `voicechat.speak`  |                                             |
+
 # You're in Grave Danger
 Docs: [B1n-ry/Youre-in-grave-danger/wiki](https://github.com/B1n-ry/Youre-in-grave-danger/wiki)  
 Config: `config/yigd.toml`
