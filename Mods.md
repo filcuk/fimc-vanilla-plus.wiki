@@ -8,7 +8,7 @@
 # Default Options
 CurseForge: [default-options](https://www.curseforge.com/minecraft/mc-mods/default-options)
 
-#### Usage:
+### Usage
 1. Configure options, keybinds and server list
 1. Join a world and run `/defaultoptions saveAll`
 1. Do not include options.txt and servers.dat in the modpack root
