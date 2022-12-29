@@ -363,6 +363,9 @@ Commands used to view the action log.
 | `lp log grouphistory <group> [page]` |             |
 | `lp log trackhistory <track> [page]` |             |
 
+# No Chat Reports
+Docs: [github.com/No-Chat-Reports](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files)
+
 # Simple Voice Chat
 Docs: [modrepo.de/voicechat/wiki](https://modrepo.de/minecraft/voicechat/wiki/)  
 Config: `config/voicechat/*`  
