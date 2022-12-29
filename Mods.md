@@ -9,6 +9,55 @@ Arguments Key:
 | :-----: | :-- | :---------------------------------------------: |
 | `ghost` | G   | Requests 4 block cube radius update from server |
 
+# Chunky
+Docs: [github.com/Chunky/wiki](https://github.com/pop4959/Chunky/wiki/Commands)
+
+## Commands
+| Command                                                    | Permission                   | Description                                           |
+| :--------------------------------------------------------- | :--------------------------- | :---------------------------------------------------- |
+| `chunky start [world] [shape] [<x> <z>] [radius] [radius]` | `chunky.command.start`       | Start a new chunk generation task                     |
+| `chunky pause [world]`                                     | `chunky.command.pause`       | Pause current tasks and save progress                 |
+| `chunky continue [world]`                                  | `chunky.command.continue`    | Continues pre-generation for all worlds               |
+| `chunky cancel [world]`                                    | `chunky.command.cancel`      | Stop and delete current or saved tasks                |
+| `chunky world [world]`                                     | `chunky.command.world`       | Sets the target world                                 |
+| `chunky shape [shape]`                                     | `chunky.command.shape`       | Set the shape to generate                             |
+| `chunky center [<x> <z>]`                                  | `chunky.command.center`      | Set the center block location                         |
+| `chunky radius  [radius]`                                  | `chunky.command.radius`      | Set the radius (or radii)                             |
+| `chunky worldborder`                                       | `chunky.command.worldborder` | Set the center and radius to match the world border   |
+| `chunky spawn`                                             | `chunky.command.spawn`       | Set the center to the default vanilla spawn point     |
+| `chunky corners <x1> <z1> <x2> <z2>`                       | `chunky.command.corners`     | Set the center and radius automatically               |
+| `chunky pattern`                                           | `chunky.command.pattern`     | Set the generation pattern                            |
+| `chunky selection`                                         | `chunky.command.selection`   | Display the current selection                         |
+| `chunky silent`                                            | `chunky.command.silent`      | Toggle displaying update messages from tasks          |
+| `chunky quiet <interval>`                                  | `chunky.command.quiet`       | Set the quiet interval for update messages from tasks |
+| `chunky progress`                                          | `chunky.command.progress`    | Display pre-generation progress in-game for all tasks |
+| `chunky reload`                                            | `chunky.command.reload`      | Reload the configuration or tasks                     |
+| `chunky trim [world] [shape] [<x> <z>] [radius] [radius]`  | `chunky.command.trim`        | Delete chunks outside the selection                   |
+
+# Chunky Border
+Docs: [github.com/ChunkyBorder/wiki](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
+
+## Commands
+| Command                         | Permission              | Description                         |
+| :------------------------------ | :---------------------- | :---------------------------------- |
+| `chunky border add [world]`     | `chunky.command.border` | Create a world border               |
+| `chunky border remove`          | `chunky.command.border` | Remove a world border               |
+| `chunky border wrap [type]`     | `chunky.command.border` | Set the world border wrap type      |
+| `chunky border list`            | `chunky.command.border` | List active world borders           |
+| `chunky border load [world]`    | `chunky.command.border` | Load the world border in a world    |
+| `chunky border bypass [player]` | `chunky.command.border` | Temporarily bypass the world border |
+
+# Connectivity
+Docs: [curseforge.com/connectivity](https://www.curseforge.com/minecraft/mc-mods/connectivity)
+
+## Commands
+| Command                               | Permission | Description                          |
+| :------------------------------------ | :--------- | :----------------------------------- |
+| `connectivity packetsClient`          |            | Show outgoing traffic (client)       |
+| `connectivity packetsPlayer [player]` |            | Traffic for specific player (server) |
+| `connectivity packetsAllPlayers`      |            | Traffic of all players (server)      |
+| `connectivity packetsSummary`         |            | Total traffic (server)               |
+
 # Default Options
 CurseForge: [curseforge.com/default-options](https://www.curseforge.com/minecraft/mc-mods/default-options)
 
@@ -26,7 +75,6 @@ CurseForge: [curseforge.com/default-options](https://www.curseforge.com/minecraf
 
 # Dynamp
 Docs: [github.com/dynmap/wiki](https://github.com/webbukkit/dynmap/wiki/Commands)
-
 
 ## Commands
 ###  Hiding Players
@@ -168,44 +216,6 @@ These commands are only available if the Markers Component has been enabled (v0.
 | `/dynmap webregister`                        | Start registration of own account for login on web interface                     |
 | `/dynmap webregister player-id`              | Start registration of another user's account for login on web interface          |
 | `/dynmap url`                                | shows the configured publicURL if defined                                        |
-
-# Chunky
-Docs: [github.com/Chunky/wiki](https://github.com/pop4959/Chunky/wiki/Commands)
-
-## Commands
-| Command                                                    | Permission                   | Description                                           |
-| :--------------------------------------------------------- | :--------------------------- | :---------------------------------------------------- |
-| `chunky start [world] [shape] [<x> <z>] [radius] [radius]` | `chunky.command.start`       | Start a new chunk generation task                     |
-| `chunky pause [world]`                                     | `chunky.command.pause`       | Pause current tasks and save progress                 |
-| `chunky continue [world]`                                  | `chunky.command.continue`    | Continues pre-generation for all worlds               |
-| `chunky cancel [world]`                                    | `chunky.command.cancel`      | Stop and delete current or saved tasks                |
-| `chunky world [world]`                                     | `chunky.command.world`       | Sets the target world                                 |
-| `chunky shape [shape]`                                     | `chunky.command.shape`       | Set the shape to generate                             |
-| `chunky center [<x> <z>]`                                  | `chunky.command.center`      | Set the center block location                         |
-| `chunky radius  [radius]`                                  | `chunky.command.radius`      | Set the radius (or radii)                             |
-| `chunky worldborder`                                       | `chunky.command.worldborder` | Set the center and radius to match the world border   |
-| `chunky spawn`                                             | `chunky.command.spawn`       | Set the center to the default vanilla spawn point     |
-| `chunky corners <x1> <z1> <x2> <z2>`                       | `chunky.command.corners`     | Set the center and radius automatically               |
-| `chunky pattern`                                           | `chunky.command.pattern`     | Set the generation pattern                            |
-| `chunky selection`                                         | `chunky.command.selection`   | Display the current selection                         |
-| `chunky silent`                                            | `chunky.command.silent`      | Toggle displaying update messages from tasks          |
-| `chunky quiet <interval>`                                  | `chunky.command.quiet`       | Set the quiet interval for update messages from tasks |
-| `chunky progress`                                          | `chunky.command.progress`    | Display pre-generation progress in-game for all tasks |
-| `chunky reload`                                            | `chunky.command.reload`      | Reload the configuration or tasks                     |
-| `chunky trim [world] [shape] [<x> <z>] [radius] [radius]`  | `chunky.command.trim`        | Delete chunks outside the selection                   |
-
-# Chunky Border
-Docs: [github.com/ChunkyBorder/wiki](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
-
-## Commands
-| Command                         | Permission              | Description                         |
-| :------------------------------ | :---------------------- | :---------------------------------- |
-| `chunky border add [world]`     | `chunky.command.border` | Create a world border               |
-| `chunky border remove`          | `chunky.command.border` | Remove a world border               |
-| `chunky border wrap [type]`     | `chunky.command.border` | Set the world border wrap type      |
-| `chunky border list`            | `chunky.command.border` | List active world borders           |
-| `chunky border load [world]`    | `chunky.command.border` | Load the world border in a world    |
-| `chunky border bypass [player]` | `chunky.command.border` | Temporarily bypass the world border |
 
 # Luck Perms
 Docs: [luckperms.net/wiki](https://luckperms.net/wiki/Home)
